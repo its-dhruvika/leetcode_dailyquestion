@@ -1,7 +1,6 @@
 # LeetCode Daily Questions 🚀
 
 Welcome to my **LeetCode Daily Questions** repository.
-
 This repository is a collection of my daily solutions to LeetCode problems as part of my journey to strengthen my understanding of **Data Structures and Algorithms (DSA)** and improve my problem-solving skills.
 
 ## 🎯 Objectives
