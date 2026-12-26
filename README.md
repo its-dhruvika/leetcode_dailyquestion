@@ -63,18 +63,15 @@ Space Complexity: O(n)
 > This table will be updated as I continue solving problems.
 
 ## 🔥 Consistency Goal
-
 My aim is to solve and upload LeetCode problems regularly to develop strong problem-solving habits and continuously improve my coding skills.
 
 ## ⭐ Repository Highlights
-
 * Daily LeetCode solutions
 * Structured and easy-to-navigate repository
 * Focus on optimized approaches
 * Regular GitHub contributions
 
 ## 🤝 Contributions
-
 This repository is primarily for personal learning and tracking progress. However, suggestions and discussions about alternative approaches are always welcome.
 
 If you find this repository helpful, consider giving it a ⭐.
