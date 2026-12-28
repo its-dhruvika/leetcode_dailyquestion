@@ -38,3 +38,13 @@ public:
         return ans;
     }
 };
+
+Approach
+Create a difference array to mark the ranges covered by existing working bulbs.
+Use a prefix sum to build a covered array. This tells us which positions are already lit.
+Scan the road from left to right:
+If the current position is already lit, move to the next position.
+If it is dark, place a new bulb at min(n - 1, i + 1).
+This covers up to three consecutive positions, so skip the positions covered by the new bulb.
+Increase the answer by one.
+Continue until the end of the road and return the total number of new bulbs placed.
