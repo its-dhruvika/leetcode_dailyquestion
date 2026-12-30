@@ -21,3 +21,51 @@ public:
         return dp[N - 1];
     }
 };
+
+
+Approach
+Build prerequisite masks
+
+For every edge u → v, set the u-th bit in pre[v].
+This tells us which nodes must be processed before node v.
+Create the DP array
+
+Use dp[mask] to store the maximum profit after processing the nodes represented by mask.
+Initialize all states with -1 and set dp[0] = 0.
+Try adding each available node
+
+Iterate through every mask.
+Skip states that are unreachable.
+Calculate the next position using popcount(mask) + 1.
+Try adding each node that:
+Has not been processed yet.
+Has all its prerequisites already processed.
+Update the new state with the maximum profit:
+dp[newMask] = max(dp[newMask], dp[mask] + score[i] * position).
+Return the answer
+
+After processing all states, return dp[(1 << n) - 1], which represents the best profit after processing every node.
+
+
+Approach
+Build prerequisite masks
+
+For every edge u → v, set the u-th bit in pre[v].
+This tells us which nodes must be processed before node v.
+Create the DP array
+
+Use dp[mask] to store the maximum profit after processing the nodes represented by mask.
+Initialize all states with -1 and set dp[0] = 0.
+Try adding each available node
+
+Iterate through every mask.
+Skip states that are unreachable.
+Calculate the next position using popcount(mask) + 1.
+Try adding each node that:
+Has not been processed yet.
+Has all its prerequisites already processed.
+Update the new state with the maximum profit:
+dp[newMask] = max(dp[newMask], dp[mask] + score[i] * position).
+Return the answer
+
+After processing all states, return dp[(1 << n) - 1], which represents the best profit after processing every node.
