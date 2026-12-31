@@ -1,0 +1,23 @@
+class Solution {
+public:
+    int findCenter(vector<vector<int>>& edges) {
+        if (edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1]) {
+            return edges[0][0];
+        }
+        return edges[0][1];
+    }
+};
+
+
+Approach:-
+
+Take the first two edges.
+Check whether edges[0][0] appears in the second edge.
+If it does, return edges[0][0].
+Otherwise, return edges[0][1].
+There is no need to check the remaining edges because the input is guaranteed to be a valid star graph.
+
+
+Complexity
+Time Complexity: O(1) because I only examine the first two edges no matter how large n is.
+Space Complexity: O(1) because I use only a fixed number of variables and no extra arrays or maps.
