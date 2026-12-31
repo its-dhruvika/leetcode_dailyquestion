@@ -10,7 +10,6 @@ public:
 
 
 Approach:-
-
 Take the first two edges.
 Check whether edges[0][0] appears in the second edge.
 If it does, return edges[0][0].
