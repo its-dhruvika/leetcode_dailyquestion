@@ -16,3 +16,13 @@ public:
         return left;
     }
 };
+
+
+Approach
+Set left = 1 and right = n.
+Calculate the middle version: mid = left + (right - left) / 2.
+Check whether mid is bad:
+If it is bad, the first bad version could be mid or an earlier version. Set right = mid.
+If it is good, the first bad version must be after it. Set left = mid + 1.
+Repeat until left == right.
+Return left, which is the first bad version.
